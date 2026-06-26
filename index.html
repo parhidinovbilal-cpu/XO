@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-O Заманбап Оюну</title>
+    <!-- CSS стилин туташтыруу -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Жогорку кошумча баскычтар -->
+    <div class="top-actions">
+        <button id="soundBtn" class="icon-btn" title="Үндү өчүрүү/күйгүзүү">🔊</button>
+        <button id="themeBtn" class="icon-btn" title="Тема алмаштыруу">🌙</button>
+    </div>
+
+    <!-- БАШКЫ МЕНЮ -->
+    <div id="menu">
+        <h1>X - O ОЮНУ</h1>
+        <div class="menu-box">
+            <button id="twoPlayerBtn">👥 2 Оюнчу (Бир телефондо)</button>
+            <button id="botBtn">🤖 Ботко каршы ойноо</button>
+        </div>
+        
+        <!-- Кыйынчылык деңгээли -->
+        <div id="difficulty" class="difficulty-box hidden">
+            <h3 style="margin-top:10px;">Деңгээлди тандаңыз:</h3>
+            <button class="level-btn" data-level="easy">🟢 Оңой</button>
+            <button class="level-btn" data-level="medium">🟡 Орто</button>
+            <button class="level-btn" data-level="hard">🔴 Кыйын (Акылдуу)</button>
+        </div>
+    </div>
+
+    <!-- ОЮН ТАЛААСЫ -->
+    <div id="game" class="hidden">
+        <div class="score-board">
+            <div class="score x-score">X: <span id="scoreX">0</span></div>
+            <div class="score o-score">O: <span id="scoreO">0</span></div>
+        </div>
+        
+        <div id="status" class="status">X баштайт</div>
+
+        <div class="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div class="controls">
+            <button id="restartBtn">🔄 Кайра баштоо</button>
+            <button id="menuBtn" style="background-color: #555;">🏠  Меню</button>
+        </div>
+    </div>
+</div>
+
+<!-- Логикалык JS файлын туташтыруу -->
+<script src="script.js"></script>
+</body>
+</html>
